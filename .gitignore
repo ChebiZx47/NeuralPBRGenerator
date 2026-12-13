@@ -1,0 +1,20 @@
+﻿__pycache__/
+*.py[cod]
+*.log
+*.blend1
+*.blend2
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Neural network weights are distributed in release archives
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Release archives are uploaded to GitHub Releases, not Git
+release/*.zip
